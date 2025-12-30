@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Production Build (Vite ka output folder)
+dist/
+build/
+
+# Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editors
+.vscode/
+.idea/
+
+# Operating System files
+.DS_Store
+Thumbs.db
